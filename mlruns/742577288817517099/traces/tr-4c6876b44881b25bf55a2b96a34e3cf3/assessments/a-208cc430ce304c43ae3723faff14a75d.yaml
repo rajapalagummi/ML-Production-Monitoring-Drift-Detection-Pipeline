@@ -1,0 +1,14 @@
+assessment_id: a-208cc430ce304c43ae3723faff14a75d
+assessment_name: expected_response
+create_time: '2026-05-26T11:00:55.660Z'
+expectation:
+  value: Use mlflow.evaluate() with relevance() and faithfulness() scorers. Create
+    eval dataset with inputs and ground_truth, then compare runs in UI.
+last_update_time: '2026-05-26T11:00:55.660Z'
+metadata:
+  demo: 'true'
+source:
+  source_id: demo_annotator
+  source_type: HUMAN
+trace_id: tr-4c6876b44881b25bf55a2b96a34e3cf3
+valid: true

@@ -1,0 +1,12 @@
+execution_duration_ms: 601
+request_preview: '{"message": "My RAG application is giving inconsistent answers.
+  How can I debug it?", "turn": 1}'
+request_time: '2026-05-22T20:47:55.433Z'
+response_preview: '{"response": "You should look at your prompts and retrieved documents
+  to see what''s happening. MLflow has some tools for this."}'
+state: OK
+trace_id: tr-4a8a79b3377f981784eb04b9b1b781cc
+trace_location:
+  mlflow_experiment:
+    experiment_id: '742577288817517099'
+  type: MLFLOW_EXPERIMENT

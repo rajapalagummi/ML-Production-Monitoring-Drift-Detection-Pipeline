@@ -1,0 +1,14 @@
+assessment_id: a-219732c2852e42048b5e6d6967293b7c
+assessment_name: expected_response
+create_time: '2026-05-26T11:00:55.660Z'
+expectation:
+  value: Enable mlflow.tracing.enable() to capture execution flow. Check the Traces
+    tab to inspect retrieved docs, prompts, and latency.
+last_update_time: '2026-05-26T11:00:55.660Z'
+metadata:
+  demo: 'true'
+source:
+  source_id: demo_annotator
+  source_type: HUMAN
+trace_id: tr-4a8a79b3377f981784eb04b9b1b781cc
+valid: true

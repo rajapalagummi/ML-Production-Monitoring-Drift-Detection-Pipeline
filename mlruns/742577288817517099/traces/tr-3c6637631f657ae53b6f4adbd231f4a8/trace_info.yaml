@@ -1,0 +1,12 @@
+execution_duration_ms: 1604
+request_preview: '{"message": "Yes, I want to deploy to Kubernetes. What''s the process?",
+  "turn": 2}'
+request_time: '2026-05-23T01:04:55.433Z'
+response_preview: '{"response": "You can build a Docker image with MLflow and deploy
+  it to Kubernetes using standard kubectl commands."}'
+state: OK
+trace_id: tr-3c6637631f657ae53b6f4adbd231f4a8
+trace_location:
+  mlflow_experiment:
+    experiment_id: '742577288817517099'
+  type: MLFLOW_EXPERIMENT

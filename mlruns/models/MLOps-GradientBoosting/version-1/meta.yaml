@@ -1,0 +1,16 @@
+creation_timestamp: 1779791542837
+current_stage: None
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1779791542837
+model_id: m-b30cad80cd594863b8a46a295049607e
+name: MLOps-GradientBoosting
+run_id: 24b71cbed5ab458885e41ac3fd8b92aa
+run_link: null
+source: models:/m-b30cad80cd594863b8a46a295049607e
+status: READY
+status_message: null
+storage_location: /Users/raja/Desktop/Projects/mlops-lifecycle-engine/mlruns/624148082042452125/models/m-b30cad80cd594863b8a46a295049607e/artifacts
+user_id: null
+version: 1
+workspace: default

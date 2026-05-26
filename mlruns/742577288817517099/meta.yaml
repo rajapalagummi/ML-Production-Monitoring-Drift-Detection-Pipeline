@@ -1,0 +1,8 @@
+artifact_location: /Users/raja/Desktop/Projects/mlops-lifecycle-engine/mlruns/742577288817517099
+creation_time: 1779793255052
+experiment_id: '742577288817517099'
+last_update_time: 1779793255052
+lifecycle_stage: active
+name: MLflow Demo
+trace_location: null
+workspace: default

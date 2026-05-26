@@ -1,0 +1,25 @@
+version: "3.9"
+
+services:
+  mlops-engine:
+    build: .
+    container_name: mlops_lifecycle_engine
+    volumes:
+      - ./outputs:/app/outputs
+      - ./data:/app/data
+      - ./models:/app/models
+      - ./mlruns:/app/mlruns
+    environment:
+      - PYTHONUNBUFFERED=1
+    command: python3 main.py
+
+  mlflow-ui:
+    build: .
+    container_name: mlflow_ui
+    volumes:
+      - ./mlruns:/app/mlruns
+    ports:
+      - "5000:5000"
+    command: mlflow ui --host 0.0.0.0 --port 5000 --backend-store-uri mlruns
+    depends_on:
+      - mlops-engine

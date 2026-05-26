@@ -1,0 +1,14 @@
+assessment_id: a-7b2cb63f7612404fb1d5ef7cda91b24e
+assessment_name: expected_response
+create_time: '2026-05-26T11:00:55.659Z'
+expectation:
+  value: Use mlflow.evaluate() with your model and scorers (e.g., relevance, faithfulness).
+    Results include per-row scores and aggregate metrics, logged to MLflow.
+last_update_time: '2026-05-26T11:00:55.659Z'
+metadata:
+  demo: 'true'
+source:
+  source_id: demo_annotator
+  source_type: HUMAN
+trace_id: tr-2eabc4b015a296f17977b80327e9684a
+valid: true

@@ -1,0 +1,14 @@
+assessment_id: a-3298fe8bcf964d56a69dc6fd7de3d715
+assessment_name: expected_response
+create_time: '2026-05-26T11:00:55.661Z'
+expectation:
+  value: Build image with `mlflow models build-docker`, push to registry, deploy with
+    K8s manifests. Container exposes /invocations endpoint.
+last_update_time: '2026-05-26T11:00:55.661Z'
+metadata:
+  demo: 'true'
+source:
+  source_id: demo_annotator
+  source_type: HUMAN
+trace_id: tr-73e1ae38f373427b6a3df901274f2b34
+valid: true

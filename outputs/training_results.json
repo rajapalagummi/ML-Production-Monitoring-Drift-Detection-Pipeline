@@ -1,0 +1,69 @@
+{
+  "champion_model": "LogisticRegression",
+  "champion_auc": 0.983,
+  "training_date": "2026-05-26T06:32:27.916342",
+  "model_results": {
+    "LogisticRegression": {
+      "accuracy": 0.94,
+      "f1_score": 0.9401,
+      "roc_auc": 0.983,
+      "precision": 0.9402,
+      "recall": 0.94,
+      "cv_auc_mean": 0.9819,
+      "cv_auc_std": 0.0018,
+      "run_id": "8bfc9ab180534aa2a051f30626f18bc8"
+    },
+    "RandomForest": {
+      "accuracy": 0.931,
+      "f1_score": 0.9304,
+      "roc_auc": 0.976,
+      "precision": 0.93,
+      "recall": 0.931,
+      "cv_auc_mean": 0.9738,
+      "cv_auc_std": 0.0038,
+      "run_id": "260e8cf45d7041a38f7acb2fc3b3eb97"
+    },
+    "GradientBoosting": {
+      "accuracy": 0.932,
+      "f1_score": 0.932,
+      "roc_auc": 0.9765,
+      "precision": 0.932,
+      "recall": 0.932,
+      "cv_auc_mean": 0.9755,
+      "cv_auc_std": 0.0044,
+      "run_id": "24b71cbed5ab458885e41ac3fd8b92aa"
+    },
+    "NeuralNetwork_MLP": {
+      "accuracy": 0.94,
+      "f1_score": 0.9406,
+      "roc_auc": 0.9784,
+      "precision": 0.9415,
+      "recall": 0.94,
+      "cv_auc_mean": 0.9788,
+      "cv_auc_std": 0.0019,
+      "run_id": "a4bdd0292d0b4e228b441854c910d499"
+    },
+    "VotingEnsemble": {
+      "accuracy": 0.94,
+      "f1_score": 0.9399,
+      "roc_auc": 0.9806,
+      "precision": 0.9398,
+      "recall": 0.94,
+      "cv_auc_mean": 0.9796,
+      "cv_auc_std": 0.003,
+      "run_id": "f2d0c9b69adb41ffbc761b8468bb90f3"
+    }
+  },
+  "features": [
+    "credit_score",
+    "annual_income",
+    "debt_ratio",
+    "employment_years",
+    "num_late_payments",
+    "loan_amount",
+    "loan_term",
+    "interest_rate",
+    "utilization_rate",
+    "num_accounts"
+  ]
+}

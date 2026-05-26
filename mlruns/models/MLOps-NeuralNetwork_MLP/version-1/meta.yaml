@@ -1,0 +1,16 @@
+creation_timestamp: 1779791545088
+current_stage: None
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1779791545088
+model_id: m-a824f217d1eb4d118c7ce68359ab2793
+name: MLOps-NeuralNetwork_MLP
+run_id: a4bdd0292d0b4e228b441854c910d499
+run_link: null
+source: models:/m-a824f217d1eb4d118c7ce68359ab2793
+status: READY
+status_message: null
+storage_location: /Users/raja/Desktop/Projects/mlops-lifecycle-engine/mlruns/624148082042452125/models/m-a824f217d1eb4d118c7ce68359ab2793/artifacts
+user_id: null
+version: 1
+workspace: default

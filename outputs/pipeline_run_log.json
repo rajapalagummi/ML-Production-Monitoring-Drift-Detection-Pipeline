@@ -1,0 +1,60 @@
+{
+  "start_time": "2026-05-26T06:32:11.602221",
+  "stages": {
+    "data_generation": {
+      "status": "complete",
+      "duration": 0.04,
+      "files": [
+        "data/baseline_train.csv",
+        "data/production_covariate_drift.csv",
+        "data/production_concept_drift.csv"
+      ]
+    },
+    "model_training": {
+      "status": "complete",
+      "duration": 16.28,
+      "champion_model": "LogisticRegression",
+      "champion_auc": 0.983
+    },
+    "drift_detection": {
+      "status": "complete",
+      "duration": 0.61,
+      "drifted_features": 10,
+      "drift_severity": "CRITICAL",
+      "retraining_recommended": true
+    },
+    "monitoring": {
+      "status": "complete",
+      "duration": 0.27,
+      "auc_degradation": -0.0033,
+      "alerts_triggered": 2,
+      "retraining_triggered": true
+    },
+    "reporting": {
+      "status": "complete",
+      "duration": 0.24
+    }
+  },
+  "outputs": [
+    "cm_gradientboosting.png",
+    "cm_logisticregression.png",
+    "cm_neuralnetwork_mlp.png",
+    "cm_randomforest.png",
+    "cm_votingensemble.png",
+    "distribution_comparison.png",
+    "drift_heatmap.png",
+    "drift_report.json",
+    "executive_summary.png",
+    "model_comparison.png",
+    "monitoring_dashboard.png",
+    "monitoring_report.json",
+    "pipeline_run_log.json",
+    "psi_scores.png",
+    "retraining_recommendation.json",
+    "shap_gradientboosting.png",
+    "shap_logisticregression.png",
+    "training_results.json"
+  ],
+  "total_duration": 17.44,
+  "end_time": "2026-05-26T06:32:29.043019"
+}

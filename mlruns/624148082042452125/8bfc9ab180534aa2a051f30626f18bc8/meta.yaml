@@ -1,0 +1,14 @@
+artifact_uri: /Users/raja/Desktop/Projects/mlops-lifecycle-engine/mlruns/624148082042452125/8bfc9ab180534aa2a051f30626f18bc8/artifacts
+end_time: 1779791534910
+entry_point_name: ''
+experiment_id: '624148082042452125'
+lifecycle_stage: active
+run_id: 8bfc9ab180534aa2a051f30626f18bc8
+run_name: LogisticRegression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1779791531747
+status: 3
+tags: []
+user_id: raja

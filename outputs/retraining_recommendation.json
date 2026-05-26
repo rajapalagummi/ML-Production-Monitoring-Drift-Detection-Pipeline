@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-05-26T06:32:29.042820",
+  "retraining_recommended": true,
+  "priority": "LOW",
+  "reasons": [
+    "Covariate drift detected in 10 features (severity: CRITICAL)",
+    "2 performance threshold alerts triggered"
+  ],
+  "champion_model": "LogisticRegression",
+  "champion_training_auc": 0.983,
+  "production_auc": 0.986,
+  "auc_degradation": -0.0033,
+  "drifted_features": [
+    "employment_years",
+    "credit_score",
+    "loan_amount",
+    "num_accounts",
+    "num_late_payments",
+    "utilization_rate",
+    "annual_income",
+    "interest_rate",
+    "loan_term",
+    "debt_ratio"
+  ],
+  "drift_severity": "CRITICAL",
+  "recommended_actions": [
+    "1. Collect fresh labeled data from current production period",
+    "2. Retrain champion model architecture on combined historical + recent data",
+    "3. Run A/B test: current champion vs retrained challenger",
+    "4. Deploy challenger if AUC improvement >= 0.01 on holdout set",
+    "5. Update reference dataset baseline for next drift detection cycle"
+  ]
+}

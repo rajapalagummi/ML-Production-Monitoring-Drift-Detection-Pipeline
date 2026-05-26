@@ -1,0 +1,41 @@
+{
+  "monitoring_timestamp": "2026-05-26T06:32:28.806284",
+  "reference_metrics": {
+    "roc_auc": 0.9827,
+    "f1_score": 0.9404,
+    "accuracy": 0.9408,
+    "precision": 0.9402,
+    "recall": 0.9408,
+    "n_samples": 5000,
+    "default_rate_actual": 0.22,
+    "default_rate_predicted": 0.212
+  },
+  "production_metrics": {
+    "roc_auc": 0.986,
+    "f1_score": 0.5466,
+    "accuracy": 0.527,
+    "precision": 0.8498,
+    "recall": 0.527,
+    "n_samples": 1000,
+    "default_rate_actual": 0.22,
+    "default_rate_predicted": 0.693
+  },
+  "performance_alerts": [
+    {
+      "metric": "f1_score",
+      "value": 0.5466,
+      "threshold": 0.7,
+      "severity": "HIGH",
+      "message": "f1_score=0.5466 below threshold 0.7 on production"
+    },
+    {
+      "metric": "accuracy",
+      "value": 0.527,
+      "threshold": 0.72,
+      "severity": "HIGH",
+      "message": "accuracy=0.5270 below threshold 0.72 on production"
+    }
+  ],
+  "retraining_triggered": true,
+  "auc_degradation": -0.0033
+}

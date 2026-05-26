@@ -1,0 +1,14 @@
+execution_duration_ms: 1260
+request_preview: '{"query": "What is MLflow Tracing and how does it help with LLM
+  observability?"}'
+request_time: '2026-05-23T15:24:55.434Z'
+response_preview: '{"response": "MLflow Tracing provides comprehensive observability
+  for LLM applications by capturing the execution flow as hierarchical spans. Each
+  span records inputs, outputs, latency, and metadata, making it easy to debug and
+  optimize your AI systems."}'
+state: OK
+trace_id: tr-506c423ff15bbc1d3c76d4a19d072123
+trace_location:
+  mlflow_experiment:
+    experiment_id: '742577288817517099'
+  type: MLFLOW_EXPERIMENT
