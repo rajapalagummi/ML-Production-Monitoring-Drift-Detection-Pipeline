@@ -223,7 +223,7 @@ outputs/
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/rajapalagummi/MLOps-Lifecycle-Engine.git
+git clone <repository-url>
 cd MLOps-Lifecycle-Engine
 
 # 2. Create virtual environment
@@ -277,10 +277,6 @@ python3 main.py --drift-only      # Drift detection only
 ## MLflow Experiment Tracking
 
 After running the pipeline, explore all experiments:
-
-```bash
-mlflow ui
-```
 
 Open `http://localhost:5000` to see:
 - All 5 training runs with full parameter and metric comparison
