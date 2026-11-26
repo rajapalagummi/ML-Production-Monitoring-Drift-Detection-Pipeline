@@ -220,7 +220,8 @@ def train_all_models(data_path: str = "data/baseline_train.csv", output_dir: str
             mlflow.sklearn.log_model(
                 pipeline,
                 artifact_path="model",
-                registered_model_name=f"MLOps-{model_name}"
+                registered_model_name=f"MLOps-{model_name}",
+                skops_trusted_types=["sklearn.tree._tree.Tree", "sklearn.ensemble._forest.RandomForestClassifier", "sklearn.pipeline.Pipeline", "numpy.dtype", "numpy.ndarray", "sklearn.neural_network._stochastic_optimizers.AdamOptimizer", "sklearn.utils._bunch.Bunch"]
             )
 
             results[model_name] = {**metrics, "run_id": run.info.run_id}
