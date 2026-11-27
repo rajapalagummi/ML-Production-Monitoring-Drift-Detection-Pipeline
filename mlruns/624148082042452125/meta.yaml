@@ -1,8 +1,0 @@
-artifact_location: /Users/raja/Desktop/Projects/mlops-lifecycle-engine/mlruns/624148082042452125
-creation_time: 1779791531645
-experiment_id: '624148082042452125'
-last_update_time: 1779791531645
-lifecycle_stage: active
-name: MLOps-Lifecycle-Engine
-trace_location: null
-workspace: default
